@@ -16,8 +16,11 @@
 
 <details>
 <summary>Sumber Dari IG <summary>
-- https://www.instagram.com/reel/DgGl5vOCSfC/
-
+- akun : www.instagram.com/pandurijal
+- postingan : www.instagram.com/reel/DgGl5vOCSfC/
+</details>
+	
+<details>
 <summary>Translations:</summary>
 
 - [Bahasa Indonesia](translations/README-id.md)
